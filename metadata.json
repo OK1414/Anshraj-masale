@@ -1,0 +1,6 @@
+{
+  "name": "Parampara Spices - Authentic Indian Masala & Homemade Condiments",
+  "description": "Handcrafted traditional Indian spices, authentic Maharashtrian goda masala, Kolhapuri kanda lasun, artisanal chutneys, and stone-ground pantry blends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
